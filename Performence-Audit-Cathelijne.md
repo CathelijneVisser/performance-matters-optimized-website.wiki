@@ -29,7 +29,7 @@ De score van kruidvat hier is 3 seconden en daardoor valt de score onder slecht.
 
 ## Speed Index (SI) 
 
-Dit wordt in seconden gemeten als het binnen 3.4 seconden geladen is, dan is de score goed. Tussen 3.4 en 5.8 seconde is oké en langer dan 5.8 is slecht. 
+Speed index houdt in hoelang het duurt om alle visuele elementen van een pagina om in te laden. Dit wordt in seconden gemeten als het binnen 3.4 seconden geladen is, dan is de score goed. Tussen 3.4 en 5.8 seconde is oké en langer dan 5.8 is slecht. 
   
 
 ## Total Blocking Time (TBT) 

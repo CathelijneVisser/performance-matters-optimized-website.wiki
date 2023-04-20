@@ -1,7 +1,5 @@
 https://pagespeed.web.dev/analysis/https-www-kruidvat-nl/lyxyxncncn?form_factor=desktop 
 
-https://pagespeed.web.dev/analysis/https-www-kruidvat-nl/wvxe42yphu?form_factor=mobile  
-
 Ik doe deze audit over www.kruidvat.nl.  
 
 ## Largest Contentful Paint (LCP) 

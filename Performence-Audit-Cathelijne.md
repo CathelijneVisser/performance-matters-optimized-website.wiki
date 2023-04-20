@@ -11,7 +11,6 @@ Kruidvat zit hier in het oranje gebied met een 3.3.
 De score kan verbeterd worden door:
 * Ongebruikte JavaScript weg te halen
 * Als er font-display in css wordt gebruikt zodat de text zichtbaar wordt terwijl de pagina inlaad
-* 
 
 ## Cumulative Layout Shift (CLS) 
 
@@ -21,7 +20,6 @@ De score van kruidvat zit hier in slecht.
 
 De score kan verbeterd worden door:
 * Als afbeeldingen een hoogte en breedte hebben dan is de kans dat ze verspringen kleiner
-* 
 
 ## First Contentful Paint (FCP) 
 
@@ -35,7 +33,9 @@ De score kan verbetert worden door:
 ## Speed Index (SI) 
 
 Speed index houdt in hoelang het duurt om alle visuele elementen van een pagina om in te laden.
-  
+
+De speed index zit in het rode gebied.
+De speed index kan verbetert worden door de hele site sneller te maken.
 
 ## Total Blocking Time (TBT) 
 

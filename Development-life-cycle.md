@@ -1,5 +1,12 @@
 # Analyseren
 
+Cathelijne heeft de leertaak geforkt, en Celine toegevoegd.
+We hebben samen de instructies gelezen en stap voor stap gevolgd. We hebben een Teamcanvas ingevuld de foto staat hieronder. 
+
+<img teamcanvas>
+
+Daarna hebben we samen deze afspraken gemaakt:
+
 Afspraken samenwerken:
 - Afmelden bij afwezigheid
 - Per onderdeel committen
@@ -7,6 +14,8 @@ Afspraken samenwerken:
 - Werken met partials
 - Begin ma, wo, vr to do bespreken
 - Als je iets nieuws probeert, maak je een branch
+
+We hebben een projectboard gemaakt met alles wat we moeten doen, we hebben er issues van gemaakt en labels toegevoegd. Dit hebben wij gedaan door middel van de MoSCoW methode. Ook hebben we onze namen aan de issues toegevoegd en stand ups geplanned. We hebben gegeken naar welke user stories er zijn en welke bij dit project horen. Daar kwamen nog wat issues uit die we aan het project board hebben toegevoegd. 
 
 # Ontwerpen
 ## Search

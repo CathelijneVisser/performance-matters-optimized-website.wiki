@@ -1,21 +1,19 @@
 # Analyseren
 
-Cathelijne heeft de leertaak geforkt, en Celine toegevoegd.
-We hebben samen de instructies gelezen en stap voor stap gevolgd. We hebben een Teamcanvas ingevuld de foto staat hieronder. 
+Cathelijne heeft de leertaak geforkt en Celine toegevoegd. We hebben samen de instructies gelezen en stap voor stap gevolgd. We hebben vervolgens samen een teamcanvas ingevuld: 
 
-<img teamcanvas>
+![SmartSelect_20230417_123407_Notewise](https://user-images.githubusercontent.com/112859814/236464291-ebb5d167-1f4e-4c67-86e5-5233c61b83f6.jpg)<br>
 
 Daarna hebben we samen deze afspraken gemaakt:
 
-Afspraken samenwerken:
 - Afmelden bij afwezigheid
 - Per onderdeel committen
-- Aangeven waarneer je pusht
+- Aangeven wanneer je pusht
 - Werken met partials
-- Begin ma, wo, vr to do bespreken
+- Begin ma, wo, vr to-do bespreken
 - Als je iets nieuws probeert, maak je een branch
 
-We hebben een projectboard gemaakt met alles wat we moeten doen, we hebben er issues van gemaakt en labels toegevoegd. Dit hebben wij gedaan door middel van de MoSCoW methode. Ook hebben we onze namen aan de issues toegevoegd en stand ups geplanned. We hebben gegeken naar welke user stories er zijn en welke bij dit project horen. Daar kwamen nog wat issues uit die we aan het project board hebben toegevoegd. 
+We hebben een projectboard gemaakt met alles wat we moeten doen. We hebben er issues van gemaakt en labels toegevoegd. Dit hebben we gedaan door middel van de MoSCoW methode. Ook hebben we onze namen aan de issues toegevoegd en stand ups geplanned. We hebben gekeken naar welke user story's er zijn en welke bij dit project horen. Daar kwamen nog wat issues uit die we aan het projectboard hebben toegevoegd. 
 
 # Ontwerpen
 ## Search

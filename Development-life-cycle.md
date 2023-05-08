@@ -37,9 +37,31 @@ Om overzicht te krijgen van onze website, hebben we een sitemap gemaakt.
 ## Refactoren
 
 ## Meer info
+Om meer informatie over een smartzone te laten zien, hebben we gekozen voor een uitschuifbaar deel. Eerst hebben we `<article>` gemaakt met alle informatie uit de api erin.
+
+``` ejs
+<article id="<%= smartzone.id %>" class="more-info">
+    <p><span>Size:</span> <%= smartzone.size %> parking spot</p>
+    <p><span>Utilization:</span> <%= smartzone.utilization %></p>
+    <p><span>Description:</span> <%- smartzone.description.html %></p>
+</article>
+```
+
+Vervolgens hebben we een icoontje toegevoegd aan de tegel om de extra informatie te kunnen togglen. Deze is gepositioneerd met position: absolute op de button en position: relative op de tegel.
+
+``` ejs
+<button class="info-icon" data-szId="<%= smartzone.id %>" aria-label="More information">
+    <svg width="25" height="25" viewBox="0 0 21 21" fill="#fff" xmlns="http://www.w3.org/2000/svg">
+        <path d="m8.92 8.6.05-.02a.98.98 0 0 1 1.14.13c.15.13.27.32.34.52.06.21.07.44.02.65l-1 4.33c-.05.21-.04.44.03.64.06.21.18.4.34.53a.98.98 0 0 0 1.13.13l.06-.03M9.97 5.61h.01v0h0v0ZM20 10.5a9.5 9.5 0 1 1-19 0 9.5 9.5 0 0 1 19 0Z" stroke="#656672" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+</button>
+```
+
+De laatste stap was 
+
 
 ## Kaart
-We hebben eerst gekeken naar welke opties er waren om een kaart in de website te zetten. Er waren 2 opties die veel gebruikt worden, dat zijn Iframes via google maps en de javascript libary Leaflet. Bij iframes waren er heel veel afleidende namen van allemaal dingen in de buurt, zoals winkels, scholen, dierentuinen en dergelijke. Dus hebben we voor Leaflet gekozen. We hebben met behulp van dit [voorbeeld](https://leafletjs.com/examples/quick-start/) de kaart zelf gemaakt. We gebruiken het mapping platform [maptiller](https://api.maptiler.com/maps/streets-v2/256/{z}/{x}/{y}.png?key=6ws7wF90PofV2LnNfOXL).
+We hebben eerst gekeken naar welke opties er waren om een kaart in de website te zetten. Er waren 2 opties die veel gebruikt worden, dat zijn Iframes via Google Maps en de javascript library Leaflet. Bij iframes waren er heel veel afleidende namen van allemaal dingen in de buurt, zoals winkels, scholen, dierentuinen en dergelijke. Dus hebben we voor Leaflet gekozen. We hebben met behulp van dit [voorbeeld](https://leafletjs.com/examples/quick-start/) de kaart zelf gemaakt. We gebruiken het mapping platform [maptiller](https://api.maptiler.com/maps/streets-v2/256/{z}/{x}/{y}.png?key=6ws7wF90PofV2LnNfOXL).
 
 ``` js
 var map = L.map('map').setView([52.2129919, 5.2793703], 7)
@@ -62,7 +84,7 @@ var ManonGroot = L.marker([51.9147605, 4.398279])
 var markersGroot = L.layerGroup([WicherGroot, WafaGroot, KarelGroot, AhmedGroot, ManonGroot]).addTo(map)
 ```
 
-We hebben ook geprobeert om er twee verschillende markers in te zetten. De opdrachtgever wilde graag een marker die over de hele parkeerplaats heen zit dus die hadden we gemaakt. Maar die zijn heel erg klein op de uitgezoomde kaart dus hadden we geprobeert om een grote standaard marker op uitgezoomt level te gebruiken en dan als je inzoomt dan komt de kleinere marker. Maar dit is nog niet gelukt.
+We hebben ook geprobeerd om er twee verschillende markers in te zetten. De opdrachtgever wil graag een marker die over de hele parkeerplaats heen valt (als een rechthoek), dus die hadden we gemaakt. Echter zijn die heel erg klein op de uitgezoomde kaart, dus hadden we geprobeerd om een grote (standaard) marker op uitgezoomd level te gebruiken en dan als je inzoomt komt de kleinere marker. Dit is nog niet gelukt.
 
 ## Performance
 

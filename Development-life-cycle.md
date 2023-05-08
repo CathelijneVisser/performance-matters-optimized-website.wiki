@@ -39,6 +39,30 @@ Om overzicht te krijgen van onze website, hebben we een sitemap gemaakt.
 ## Meer info
 
 ## Kaart
+We hebben eerst gekeken naar welke opties er waren om een kaart in de website te zetten. Er waren 2 opties die veel gebruikt worden, dat zijn Iframes via google maps en de javascript libary Leaflet. Bij iframes waren er heel veel afleidende namen van allemaal dingen in de buurt, zoals winkels, scholen, dierentuinen en dergelijke. Dus hebben we voor Leaflet gekozen. We hebben met behulp van dit [voorbeeld](https://leafletjs.com/examples/quick-start/) de kaart zelf gemaakt. We gebruiken het mapping platform [maptiller](https://api.maptiler.com/maps/streets-v2/256/{z}/{x}/{y}.png?key=6ws7wF90PofV2LnNfOXL).
+
+``` js
+var map = L.map('map').setView([52.2129919, 5.2793703], 7)
+
+L.tileLayer('https://api.maptiler.com/maps/streets-v2/256/{z}/{x}/{y}.png?key=6ws7wF90PofV2LnNfOXL', {
+    maxZoom: 19,
+    attribution: '<a href="https://www.maptiler.com/copyright/" target="_blank">&copy; MapTiler</a> <a href="https://www.openstreetmap.org/copyright" target="_blank">&copy; OpenStreetMap contributors</a>',
+}).addTo(map)
+```
+
+Daarna hebben we er markers in gezet met de hulp van dit [voorbeeld](https://leafletjs.com/examples/custom-icons/). Hierdoor staan er 5 markers in de kaart.
+
+``` js
+var WicherGroot = L.marker([51.915775, 4.477979])
+var WafaGroot = L.marker([51.9200524, 4.4660027])
+var KarelGroot = L.marker([52.3653432, 4.864459999999999])
+var AhmedGroot = L.marker([51.91511389999999, 4.3975444])
+var ManonGroot = L.marker([51.9147605, 4.398279])
+
+var markersGroot = L.layerGroup([WicherGroot, WafaGroot, KarelGroot, AhmedGroot, ManonGroot]).addTo(map)
+```
+
+We hebben ook geprobeert om er twee verschillende markers in te zetten. De opdrachtgever wilde graag een marker die over de hele parkeerplaats heen zit dus die hadden we gemaakt. Maar die zijn heel erg klein op de uitgezoomde kaart dus hadden we geprobeert om een grote standaard marker op uitgezoomt level te gebruiken en dan als je inzoomt dan komt de kleinere marker. Maar dit is nog niet gelukt.
 
 ## Performance
 

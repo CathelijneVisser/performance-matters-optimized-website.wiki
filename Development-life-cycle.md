@@ -32,6 +32,11 @@ Om overzicht te krijgen van onze website, hebben we een sitemap gemaakt.
 
 <img src="https://user-images.githubusercontent.com/112859814/233027687-e587e1a9-975c-47f9-b372-cb61ca384d11.jpg" alt="" width=200px><br>
 
+## Sitemap 2.0
+Na een tip van de docenten hebben we een uitgebreidere sitemap gemaakt van de complete website op een whiteboard. Hier staan dus ook pagina's in die (nog) niet gemaakt zijn.
+
+<img src="https://github.com/CathelijneVisser/performance-matters-optimized-website/assets/112859814/5f6c384e-6445-4341-a98a-14957be62900" alt="" width=700px><br>
+
 # Bouwen
 
 ## Refactoren

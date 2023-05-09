@@ -35,6 +35,7 @@ Om overzicht te krijgen van onze website, hebben we een sitemap gemaakt.
 # Bouwen
 
 ## Refactoren
+Aangezien wij van onze opdrachtgever een design moesten namaken, had het geen zin om weer helemaal opnieuw te beginnen met bouwen. We hadden beide al code die op dit design was gemaakt. We hebben de beste onderdelen van onze code samengevoegd in de nieuwe repo. Vervolgens hebben we een grondige refactor gedaan door alle documenten. Vanuit deze code zijn we verder gaan bouwen.
 
 ## Meer info
 Om meer informatie over een smartzone te laten zien, hebben we gekozen voor een uitschuifbaar deel. Eerst hebben we `<article>` gemaakt met alle informatie uit de api erin.
@@ -57,8 +58,19 @@ Vervolgens hebben we een icoontje toegevoegd aan de tegel om de extra informatie
 </button>
 ```
 
-De laatste stap was 
+De laatste stap was het werkend maken van de button. We moesten een forEach functie gebruiken en data toevoegen aan de buttons van de smartzones zodat de button zou werken voor de betreffende tegel.
 
+``` js
+const infoIcons = document.querySelectorAll(".info-icon")
+
+infoIcons.forEach(infoIcon => {
+    infoIcon.addEventListener("click", (event) => {
+        const moreInfoText = document.getElementById(infoIcon.dataset.szid);
+
+        moreInfoText.classList.toggle("show-more-info")
+    })
+})
+```
 
 ## Kaart
 We hebben eerst gekeken naar welke opties er waren om een kaart in de website te zetten. Er waren 2 opties die veel gebruikt worden, dat zijn Iframes via Google Maps en de javascript library Leaflet. Bij iframes waren er heel veel afleidende namen van allemaal dingen in de buurt, zoals winkels, scholen, dierentuinen en dergelijke. Dus hebben we voor Leaflet gekozen. We hebben met behulp van dit [voorbeeld](https://leafletjs.com/examples/quick-start/) de kaart zelf gemaakt. We gebruiken het mapping platform [maptiller](https://api.maptiler.com/maps/streets-v2/256/{z}/{x}/{y}.png?key=6ws7wF90PofV2LnNfOXL).
@@ -87,6 +99,15 @@ var markersGroot = L.layerGroup([WicherGroot, WafaGroot, KarelGroot, AhmedGroot,
 We hebben ook geprobeerd om er twee verschillende markers in te zetten. De opdrachtgever wil graag een marker die over de hele parkeerplaats heen valt (als een rechthoek), dus die hadden we gemaakt. Echter zijn die heel erg klein op de uitgezoomde kaart, dus hadden we geprobeerd om een grote (standaard) marker op uitgezoomd level te gebruiken en dan als je inzoomt komt de kleinere marker. Dit is nog niet gelukt.
 
 ## Performance
+Om de performance zo goed mogelijk te maken, hebben we een aantal zaken toegevoegd aan onze code.
+* De svg's zijn door [SVGOMG](https://svgomg.net/) gehaald om ze kleiner te maken
+* Er wordt een webp afbeelding aangeboden indien de internetverbinding slechter is
+``` html
+<picture>
+    <source srcset="assets/img/logo-purple.webp" type="image/webp">
+    <img src="assets/img/logo-purple.png" alt="" width="80px" height="37.6px" class="logo">
+</picture>
+```
 
 # Integreren
 

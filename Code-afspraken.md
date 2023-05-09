@@ -1,8 +1,8 @@
-## Afbeeldingen 
-* Afbeeldingen hebben een alt text
-* Afbeeldingen hebben een WebP als optie met een fallback naar jpg of jpeg
-* Afbeeldingen hebben een width en height
-* Afbeeldingen hebben lazy loading
+# Afbeeldingen 
+* Afbeeldingen hebben een alt text (`alt=""`)
+* Afbeeldingen hebben een WebP als optie met een fallback naar jpg of png
+* Afbeeldingen hebben een width en height in de html code
+* Afbeeldingen hebben `loading="lazy"`
 
 _Voorbeeld:_
 ``` html
@@ -12,9 +12,25 @@ _Voorbeeld:_
 </picture>
 ```
 
-## Kleuren
+# Kleuren
+* Kleuren worden gedefinieerd in variabelen in de :root in css
+* De huiskleuren die worden gebruikt zijn:
+    * #524dd0
+    * #00ffec
+    * Gradiënt van #524dd0 naar #84389e
 
-## Css opbouw
+_Voorbeeld:_
+``` css
+:root {
+    --purple-color: #524dd0;
+    --green-color: #00ffec;
+    --gradient-color: linear-gradient(90deg, #524dd0 0%, #84389e 100%);
+    --black-color: #000;
+    --white-color: #fff;
+}
+```
+
+# Css opbouw
 * De opbouw in het document is als volgt:
     1. Fonts inladen
     2. De :root met variabelen
@@ -34,86 +50,53 @@ _Voorbeeld:_
 /***********************************************************************************************************************/
 
 .book {
-    padding: 2rem;
-    overflow-y: scroll;
+    ...
 }
 
 h1 {
-    font-size: 2rem;
+    ...
 }
 
 /* Form */
 
 fieldset {
-    border: none;
-    padding: 0;
-    margin: 1.5rem 0 0 0;
-    display: flex;
-    flex-direction: column;
+    ...
 }
 
 legend {
-    padding: 0;
-    font-size: 1.3rem;
-    font-weight: 600;
+    ...
 }
 
 label {
-    margin-top: 0;
-    margin-bottom: 0.3rem;
+    ...
 }
 
 /* Input types */
 
 select {
-    width: 22rem;
-    border: var(--border-form);
-    border-radius: var(--border-radius-form);
-    cursor: pointer;
+    ...
 }
 
 input[type=date], [type=time] {
-    width: 8rem;
-    border: var(--border-form);
-    border-radius: var(--border-radius-form);
-    cursor: pointer;
+    ...
 }
 
 input[type=text], [type=email] {
-    padding-left: 0.5rem;
-    border: var(--border-form);
-    border-radius: var(--border-radius-form);
-    max-width: 22rem;
-    cursor: text;
+    ...
 }
 
-/* Invalid */
-
-input.invalid, select.invalid {
-    border: solid 2px red;
-    background-color: rgba(255, 0, 0, 0.2);
-}
-
-/* Submit */
-
-.submit-button {
-    position: relative;
-    margin-top: 1rem;
-    height: calc(4rem - 1.2rem);
-    width: 22rem;
-    z-index: 1;
-}
+enzovoort
 ```
 
-## JS client opbouw 
+# JS client opbouw 
 * De code is opgebouwd per ...
 * In comments staat geschreven waarvoor bepaalde code is per ...
 * Er staat boven code waar het stuk code voor is
 * Variabelen worden in het Engels geschreven en met lowerCamelCase
 
-## EJS opbouw
+# EJS opbouw
 
-## Node opbouw
+# Node opbouw
 * Er staat boven code waar het stuk code voor is
 * De structuur van de code is als volgt: 
     1. alle dingen die we nodig hebben aanroepen/instaleren 
@@ -142,7 +125,7 @@ server.get("/book", (request, response) => {
 })
 ```
 
-## Taal in code
+# Taal in code
 * We gebruiken overal Engels
 
-## Comments
+# Comments

@@ -22,5 +22,6 @@
 * Variable worden in het Engels geschreven en met lowerCamelCase
 
 ## Taal in code
+* We gebruiken overal Engels
 
 ## Comments

@@ -106,7 +106,8 @@ We hebben ook geprobeerd om er twee verschillende markers in te zetten. De opdra
 ## Performance
 Om de performance zo goed mogelijk te maken, hebben we een aantal zaken toegevoegd aan onze code.
 * De svg's zijn door [SVGOMG](https://svgomg.net/) gehaald om ze kleiner te maken
-* Er wordt een webp afbeelding aangeboden indien de internetverbinding slechter is
+* Er wordt een webp afbeelding aangeboden indien de browser deze vorm support
+* Afbeeldingen hebben in de html een `width` en `height` attribuut.
 ``` html
 <picture>
     <source srcset="assets/img/logo-purple.webp" type="image/webp">
@@ -117,9 +118,16 @@ Om de performance zo goed mogelijk te maken, hebben we een aantal zaken toegevoe
 # Integreren
 
 # Testen
+Naast het continu testen van de code die we schrijven, hebben we onze website op verschillende onderdelen nog getest.
 
 ## Accessibility
 
-## Performance
+We hebben de toegankelijkheid getest met behulp van lighthouse in Google Chrome. De eerste keer was de score niet optimaal:
 
-## Usertest
+<img src="https://github.com/CathelijneVisser/performance-matters-optimized-website/assets/112859814/8b5510fb-6eef-42e3-8282-2b7928c34719" alt="" width="300px"><br>
+
+Dit komt doordat de buttons met de icoontjes geen `aria-label` hadden. Hierdoor is het voor een screenreader niet duidelijk waar de button voor is. In de code hebben we dit toegevoegd en vervolgens was de score 100.
+
+<img src="https://github.com/CathelijneVisser/performance-matters-optimized-website/assets/112859814/d73c2abd-32f2-4b2d-8530-f30d8b58515d" alt="" width="300px"><br>
+
+## Performance

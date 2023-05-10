@@ -125,6 +125,11 @@ Om de performance zo goed mogelijk te maken, heb ik een aantal zaken toegevoegd 
 ```
 
 # Integreren
+We hebben samen in de ‘main’ gewerkt voor kleine dingetjes, daar hebben we opgelet om niet in dezelfde bestandjes te werken.  We hebben elke keer gepulled voordat we zelf pushen. 
+
+Voor grote nieuwe stukken hebben we een branch aangemaakt. Daar zijn we in gaan werken. Die hebben we, toen we klaar waren, terug naar de main gemerged. We hebben via Github een pull-request gemaakt. Die hebben we met Github desktop geopend in VSC zodat we de merge conflicten konden oplossen. Daarna hebben we op Github de merge gedaan.  
+
+We hebben de website live gezet via cyclic. 
 
 # Testen
 Naast het continu testen van de code die we schrijven, hebben we onze website op verschillende onderdelen nog getest.

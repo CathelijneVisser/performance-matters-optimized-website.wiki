@@ -1,3 +1,6 @@
+# Taal in code
+* We gebruiken overal Engels
+
 # Afbeeldingen 
 * Afbeeldingen hebben een alt text (`alt=""`)
 * Afbeeldingen hebben een WebP als optie met een fallback naar jpg of png
@@ -14,7 +17,7 @@ _Voorbeeld:_
 
 # Kleuren
 * Kleuren worden gedefinieerd in variabelen in de :root in css
-* De huiskleuren die worden gebruikt zijn:
+* De huisstijlkleuren die worden gebruikt zijn:
     * #524dd0
     * #00ffec
     * Gradiënt van #524dd0 naar #84389e
@@ -89,12 +92,26 @@ enzovoort
 ```
 
 # JS client opbouw 
-* De code is opgebouwd per ...
-* In comments staat geschreven waarvoor bepaalde code is per ...
-* Er staat boven code waar het stuk code voor is
+* De code is opgebouwd per onderdeel
+* In comments staat geschreven voor welk onderdeel deze code is bedoeld
+* Variabelen die voor meerdere onderdelen worden gebruikt, staan bovenaan het document
 * Variabelen worden in het Engels geschreven en met lowerCamelCase
 
 # EJS opbouw
+* De pagina's worden opgevuld door middel van partials
+
+_Voorbeeld:_
+``` ejs
+<%- include('./partials/head') %>
+
+<%- include('./partials/zones') %>
+    
+<%- include('./partials/map') %>
+
+<%- include('./partials/nav') %>
+
+<%- include('./partials/foot') %>
+```
 
 # Node opbouw
 * Er staat boven code waar het stuk code voor is
@@ -124,8 +141,3 @@ server.get("/book", (request, response) => {
   })
 })
 ```
-
-# Taal in code
-* We gebruiken overal Engels
-
-# Comments

@@ -38,12 +38,17 @@ Na een tip van de docenten hebben we een uitgebreidere sitemap gemaakt van de co
 <img src="https://github.com/CathelijneVisser/performance-matters-optimized-website/assets/112859814/5f6c384e-6445-4341-a98a-14957be62900" alt="" width=700px><br>
 
 # Bouwen
+Sommige onderdelen hebben we samen gemaakt, andere hebben we individueel gemaakt. 
 
 ## Refactoren
+_Dit stuk hebben wij samen gedaan:_
+
 Aangezien wij van onze opdrachtgever een design moesten namaken, had het geen zin om weer helemaal opnieuw te beginnen met bouwen. We hadden beide al code die op dit design was gemaakt. We hebben de beste onderdelen van onze code samengevoegd in de nieuwe repo. Vervolgens hebben we een grondige refactor gedaan door alle documenten. Vanuit deze code zijn we verder gaan bouwen.
 
 ## Meer info
-Om meer informatie over een smartzone te laten zien, hebben we gekozen voor een uitschuifbaar deel. Eerst hebben we `<article>` gemaakt met alle informatie uit de api erin.
+_Dit stuk heeft Celine gedaan:_
+
+Om meer informatie over een smartzone te laten zien, hebben we gekozen voor een uitschuifbaar deel. Eerst heb ik een `<article>` gemaakt met alle informatie uit de api erin.
 
 ``` ejs
 <article id="<%= smartzone.id %>" class="more-info">
@@ -53,7 +58,7 @@ Om meer informatie over een smartzone te laten zien, hebben we gekozen voor een 
 </article>
 ```
 
-Vervolgens hebben we een icoontje toegevoegd aan de tegel om de extra informatie te kunnen togglen. Deze is gepositioneerd met position: absolute op de button en position: relative op de tegel.
+Vervolgens heb ik een icoontje toegevoegd aan de tegel om de extra informatie te kunnen togglen. Deze is gepositioneerd met `position: absolute` op de button en `position: relative` op de tegel.
 
 ``` ejs
 <button class="info-icon" data-szId="<%= smartzone.id %>" aria-label="More information">
@@ -63,7 +68,7 @@ Vervolgens hebben we een icoontje toegevoegd aan de tegel om de extra informatie
 </button>
 ```
 
-De laatste stap was het werkend maken van de button. We moesten een forEach functie gebruiken en data toevoegen aan de buttons van de smartzones zodat de button zou werken voor de betreffende tegel.
+De laatste stap was het werkend maken van de button. Ik moest een forEach functie gebruiken en data toevoegen aan de buttons van de smartzones zodat de button zou werken voor de betreffende tegel.
 
 ``` js
 const infoIcons = document.querySelectorAll(".info-icon")
@@ -78,7 +83,9 @@ infoIcons.forEach(infoIcon => {
 ```
 
 ## Kaart
-We hebben eerst gekeken naar welke opties er waren om een kaart in de website te zetten. Er waren 2 opties die veel gebruikt worden, dat zijn Iframes via Google Maps en de javascript library Leaflet. Bij iframes waren er heel veel afleidende namen van allemaal dingen in de buurt, zoals winkels, scholen, dierentuinen en dergelijke. Dus hebben we voor Leaflet gekozen. We hebben met behulp van dit [voorbeeld](https://leafletjs.com/examples/quick-start/) de kaart zelf gemaakt. We gebruiken het mapping platform [maptiller](https://api.maptiler.com/maps/streets-v2/256/{z}/{x}/{y}.png?key=6ws7wF90PofV2LnNfOXL).
+_Dit stuk heeft Cathelijne gedaan:_
+
+Ik heb eerst gekeken naar welke opties er waren om een kaart in de website te zetten. Er waren 2 opties die veel gebruikt worden, dat zijn Iframes via Google Maps en de javascript library Leaflet. Bij iframes waren er heel veel afleidende namen van allemaal dingen in de buurt, zoals winkels, scholen, dierentuinen en dergelijke. Dus hebben we gezamenlijk voor Leaflet gekozen. Ik heb met behulp van dit [voorbeeld](https://leafletjs.com/examples/quick-start/) de kaart zelf gemaakt. Ik gebruik het mapping platform [maptiller](https://api.maptiler.com/maps/streets-v2/256/{z}/{x}/{y}.png?key=6ws7wF90PofV2LnNfOXL).
 
 ``` js
 var map = L.map('map').setView([52.2129919, 5.2793703], 7)
@@ -89,7 +96,7 @@ L.tileLayer('https://api.maptiler.com/maps/streets-v2/256/{z}/{x}/{y}.png?key=6w
 }).addTo(map)
 ```
 
-Daarna hebben we er markers in gezet met de hulp van dit [voorbeeld](https://leafletjs.com/examples/custom-icons/). Hierdoor staan er 5 markers in de kaart.
+Daarna heb ik er markers in gezet met de hulp van dit [voorbeeld](https://leafletjs.com/examples/custom-icons/). Hierdoor staan er 5 markers in de kaart.
 
 ``` js
 var WicherGroot = L.marker([51.915775, 4.477979])
@@ -101,10 +108,12 @@ var ManonGroot = L.marker([51.9147605, 4.398279])
 var markersGroot = L.layerGroup([WicherGroot, WafaGroot, KarelGroot, AhmedGroot, ManonGroot]).addTo(map)
 ```
 
-We hebben ook geprobeerd om er twee verschillende markers in te zetten. De opdrachtgever wil graag een marker die over de hele parkeerplaats heen valt (als een rechthoek), dus die hadden we gemaakt. Echter zijn die heel erg klein op de uitgezoomde kaart, dus hadden we geprobeerd om een grote (standaard) marker op uitgezoomd level te gebruiken en dan als je inzoomt komt de kleinere marker. Dit is nog niet gelukt.
+Ik heb ook geprobeerd om er twee verschillende markers in te zetten. De opdrachtgever wil graag een marker die over de hele parkeerplaats heen valt (als een rechthoek), dus die had ik gemaakt. Echter zijn die heel erg klein op de uitgezoomde kaart, dus had ik geprobeerd om een grote (standaard) marker op uitgezoomd level te gebruiken en dan als je inzoomt komt de kleinere marker. Dit is nog niet gelukt.
 
 ## Performance
-Om de performance zo goed mogelijk te maken, hebben we een aantal zaken toegevoegd aan onze code.
+_Dit stuk heeft Celine gedaan:_
+
+Om de performance zo goed mogelijk te maken, heb ik een aantal zaken toegevoegd aan de code.
 * De svg's zijn door [SVGOMG](https://svgomg.net/) gehaald om ze kleiner te maken
 * Er wordt een webp afbeelding aangeboden indien de browser deze vorm support
 * Afbeeldingen hebben in de html een `width` en `height` attribuut.
@@ -121,7 +130,6 @@ Om de performance zo goed mogelijk te maken, hebben we een aantal zaken toegevoe
 Naast het continu testen van de code die we schrijven, hebben we onze website op verschillende onderdelen nog getest.
 
 ## Accessibility
-
 We hebben de toegankelijkheid getest met behulp van lighthouse in Google Chrome. De eerste keer was de score niet optimaal:
 
 <img src="https://github.com/CathelijneVisser/performance-matters-optimized-website/assets/112859814/8b5510fb-6eef-42e3-8282-2b7928c34719" alt="" width="300px"><br>
@@ -131,3 +139,17 @@ Dit komt doordat de buttons met de icoontjes geen `aria-label` hadden. Hierdoor 
 <img src="https://github.com/CathelijneVisser/performance-matters-optimized-website/assets/112859814/d73c2abd-32f2-4b2d-8530-f30d8b58515d" alt="" width="300px"><br>
 
 ## Performance
+We hebben via PageSpeed Insights een performance test gedaan. De eerste keer waren dit de resultaten:
+
+<img src="https://github.com/CathelijneVisser/performance-matters-optimized-website/assets/112859814/378dac13-084e-487b-a9b7-9d3ad6ed397f" alt="" width="400px"><br>
+<img src="https://github.com/CathelijneVisser/performance-matters-optimized-website/assets/112859814/e917d2b8-9407-4505-be38-ef70dbd4724b" alt="" width="400px"><br>
+
+We hebben aanpassingen gedaan op de volgende onderdelen:
+* `width` en `height` bij afbeeldingen specifieke grootte geven
+* `font-display: swap` bij de fonts gezet
+* Aan de link naar het JS document `async` toegevoegd
+* Aan de link naar het CSS document `disable` en `media="screen"` toegevoegd
+
+Hierna was onze score 100:
+
+<img src="https://github.com/CathelijneVisser/performance-matters-optimized-website/assets/112859814/7a962c25-8844-457a-b4c3-9ddab02e5d93" alt="" width="400px"><br>

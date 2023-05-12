@@ -27,3 +27,5 @@ Media queery: mobile not working
 Nav bar active
 Filter & searchbar
 Chatbot (thema sprint)
+Terug link van kaart naar zones
+Nav en logo andere achtergondkleur
